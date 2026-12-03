@@ -1,48 +1,213 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Responsive Portfolio Website Design</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Eduardo Perilo · Desenvolvimento de Software</title>
+  <meta name="description" content="Eduardo Perilo — estudante de Análise e Desenvolvimento de Sistemas no CEUB, em Brasília. Apps com React, TypeScript e Supabase, desenvolvidos com IA. Em busca de estágio em tecnologia.">
+  <meta property="og:title" content="Eduardo Perilo · Desenvolvimento de Software">
+  <meta property="og:description" content="Estudante de ADS no CEUB construindo apps com React, TypeScript, Supabase e IA. Em busca de estágio em tecnologia.">
+  <meta property="og:image" content="https://eduperilo.github.io/assets/avatar.jpg">
+  <meta property="og:url" content="https://eduperilo.github.io/">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/avatar.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-     <div class="hero-header">
-        <div class="wrapper">
-            <header>
-                <div class="logo">
-                    <i class="fa-solid fa-a"></i>
-                    <div class="logo-text">Eduardo Perilo</div>
-                </div>
-                <nav>
-                    <div class="togglebtn">
-                        <span></span>
-                        <span></span>
-                        <span></span>
-                    </div>
-                    <ul class="navlinks">
-                        <li><a href="https://github.com/Eduperilo">GitHub</a></li>
-                        <li><a href="https://www.instagram.com/edu_perilo/">Instagram</a></li>
-                        <li><a href="https://www.linkedin.com/in/eduardo-perilo-2b8a0b304">Linkedin</a></li>
-                    </ul>
-                </nav>
-            </header>
-            <div class="container">
-                 <div class="hero-pic">
-                    <img src="images/FotoEduardo.jpeg" alt="profile pic">
-                 </div>
-                 <div class="hero-text">
-                    <h5>Oi, eu sou o Eduado Perilo <span class="input">Aluno de Análise e desenvolvimento de sistemas</span></h5>
-                    <h1>Eduardo Perilo</h1>
-                    <p> Eduardo Perilo é estudante de Economia na Universidade de Brasília (UnB) e de Análise e Desenvolvimento de Sistemas no UniCEUB. Com um perfil multidisciplinar, ele combina raciocínio analítico com habilidades técnicas, atuando também como operador de telemarketing, onde desenvolveu organização, comunicação e foco em resultados. Possui conhecimento em Java, versionamento com Git/GitHub e experiência prática em montagem e manutenção de hardware. Atualmente, desenvolve projetos acadêmicos com ênfase em lógica de programação e estruturação de portfólios profissionais.
-                    </p>
+  <header class="nav">
+    <div class="wrap nav__inner">
+      <a href="#topo" class="nav__brand">Eduardo Perilo</a>
+      <nav class="nav__links" aria-label="Seções">
+        <a href="#sobre">Sobre</a>
+        <a href="#experiencia">Experiência</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#contato" class="nav__cta">Contato</a>
+      </nav>
+    </div>
+  </header>
 
-                    <div class="btn-group">
-                    </div>
-                 </div>
-            </div>
+  <main id="topo">
+    <!-- HERO -->
+    <section class="hero wrap">
+      <p class="hero__kicker">Desenvolvimento de software · Brasília, DF</p>
+      <h1>Eduardo Perilo</h1>
+      <p class="lead">Estudante de Análise e Desenvolvimento de Sistemas no CEUB. Construo aplicativos com React, TypeScript e Supabase, usando IA no processo, e procuro meu primeiro estágio em tecnologia.</p>
+      <div class="hero__actions">
+        <a class="btn btn--primary" href="assets/Curriculo_Eduardo_Perilo.pdf" download>Baixar currículo</a>
+        <a class="btn btn--ghost" href="#projetos">Ver projetos</a>
+        <a class="btn btn--ghost" href="https://www.linkedin.com/in/eduardo-perilo/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      </div>
+    </section>
+
+    <!-- NÚMEROS -->
+    <section class="facts wrap" aria-label="Destaques">
+      <div class="fact"><strong>iOS + Android</strong><span>App publicado no TestFlight e na Play Store</span></div>
+      <div class="fact"><strong>3º semestre</strong><span>Análise e Desenvolvimento de Sistemas · CEUB</span></div>
+      <div class="fact"><strong>Vendedor destaque</strong><span>Premiado em diversos meses na área de vendas</span></div>
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="section wrap">
+      <div class="section__head">
+        <span class="section__num">01</span>
+        <h2>Sobre</h2>
+      </div>
+      <div class="about">
+        <figure class="about__photo">
+          <img src="assets/eduardo.jpg" alt="Eduardo Perilo trabalhando no notebook em um escritório com vista para o Estádio Mané Garrincha, em Brasília" width="794" height="1400" loading="lazy">
+        </figure>
+        <div class="about__text">
+        <p>Comecei pela curiosidade com hardware — montando, diagnosticando e consertando computadores — e hoje estou do outro lado: criando software. No curso de ADS aprendi a base de lógica e programação; nos projetos, aprendi a entregar.</p>
+        <p>Meu jeito de trabalhar combina <strong>visão de produto</strong> com <strong>IA aplicada ao desenvolvimento</strong>: defino funcionalidades, escrevo bons prompts, conduzo ferramentas como Claude Code e Codex e, principalmente, valido cada interface, fluxo e integração até funcionar de verdade.</p>
+        <p>Antes da tecnologia, trabalhei com vendas. Isso me deixou um hábito que levo para o código: entender o que a pessoa do outro lado realmente precisa.</p>
         </div>
-     </div>
+      </div>
+    </section>
+
+    <!-- EXPERIÊNCIA -->
+    <section id="experiencia" class="section wrap">
+      <div class="section__head">
+        <span class="section__num">02</span>
+        <h2>Experiência</h2>
+      </div>
+      <ol class="timeline">
+        <li class="job">
+          <div class="job__meta">
+            <span class="job__date">jun 2026 — ago 2026</span>
+            <span class="tag">Tecnologia</span>
+          </div>
+          <div class="job__body">
+            <h3>Sirius Sports</h3>
+            <p class="job__role">Desenvolvimento de aplicativo · projeto colaborativo</p>
+            <ul>
+              <li>Conduzi a criação da interface de uma plataforma que avalia atletas de futebol com IA, com notas por exercício, ranking e perfis acessíveis a clubes, marcas e agências.</li>
+              <li>Orientei e validei a implementação assistida por IA da autenticação, da integração com Supabase e dos fluxos entre os painéis de atletas e administradores.</li>
+              <li>Cuidei da distribuição para testes no iOS e do controle de versões no TestFlight. O app também foi publicado na Play Store.</li>
+            </ul>
+            <ul class="chips" aria-label="Tecnologias">
+              <li>React</li><li>TypeScript</li><li>TanStack Start</li><li>Tailwind CSS</li><li>Supabase</li>
+            </ul>
+          </div>
+        </li>
+        <li class="job">
+          <div class="job__meta">
+            <span class="job__date">out 2025 — abr 2026</span>
+            <span class="tag tag--muted">Comercial</span>
+          </div>
+          <div class="job__body">
+            <h3>Consultor de vendas</h3>
+            <p class="job__role">Vendas consultivas · Brasília, DF</p>
+            <ul>
+              <li>Atendimento comercial de ponta a ponta: prospecção, entendimento da necessidade do cliente, apresentação, negociação e fechamento.</li>
+              <li>Criação de anúncios e divulgação digital dos produtos.</li>
+              <li>Premiado como vendedor destaque em diversos meses.</li>
+            </ul>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- PROJETOS -->
+    <section id="projetos" class="section wrap">
+      <div class="section__head">
+        <span class="section__num">03</span>
+        <h2>Projetos</h2>
+      </div>
+      <div class="projects">
+        <article class="project project--feature">
+          <div class="project__top">
+            <span class="project__kind">App mobile · iOS e Android</span>
+            <span class="status status--live">Publicado</span>
+          </div>
+          <h3>Sirius Sports</h3>
+          <p>Plataforma de avaliação de atletas de futebol por IA. Atletas recebem notas por exercício e entram em um ranking; clubes, marcas e agências acessam os perfis para descobrir talentos.</p>
+          <ul class="chips"><li>React</li><li>TypeScript</li><li>Supabase</li><li>TestFlight</li></ul>
+        </article>
+
+        <article class="project">
+          <div class="project__top">
+            <span class="project__kind">SaaS web</span>
+            <span class="status">Em desenvolvimento</span>
+          </div>
+          <h3>FlipRadar</h3>
+          <p>Ferramenta para analisar compra, reforma e revenda de imóveis: fluxo de custos, cenários editáveis, break-even, preço máximo de compra para um ROI desejado e comparação entre imóveis.</p>
+          <ul class="chips"><li>Next.js</li><li>TypeScript</li><li>Supabase</li><li>Vitest</li><li>Playwright</li></ul>
+        </article>
+
+        <article class="project">
+          <div class="project__top">
+            <span class="project__kind">App iOS</span>
+            <span class="status">Em desenvolvimento</span>
+          </div>
+          <h3>Gastei</h3>
+          <p>Aplicativo pessoal de controle de gastos para iPhone, com IA para registrar e organizar despesas do dia a dia sem esforço.</p>
+          <ul class="chips"><li>iOS</li><li>Backend próprio</li><li>IA</li></ul>
+        </article>
+
+        <article class="project project--link">
+          <div class="project__top">
+            <span class="project__kind">Estudos</span>
+          </div>
+          <h3>Exercícios em Java</h3>
+          <p>Programas de lógica de programação do início do curso: calculadoras, diferença entre datas, conversão de tempo e cálculo de salários mínimos.</p>
+          <a class="project__more" href="https://github.com/Eduperilo" target="_blank" rel="noopener">Ver no GitHub ↗</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- COMPETÊNCIAS -->
+    <section class="section wrap">
+      <div class="section__head">
+        <span class="section__num">04</span>
+        <h2>Competências</h2>
+      </div>
+      <div class="skills">
+        <div class="skill">
+          <h3>Tecnologias</h3>
+          <p>React, TypeScript, Next.js, TanStack Start, Tailwind CSS, Supabase, Java</p>
+        </div>
+        <div class="skill">
+          <h3>Ferramentas</h3>
+          <p>VS Code, Git e GitHub, TestFlight, Docker, RunPod, Claude Code, Codex, Lovable</p>
+        </div>
+        <div class="skill">
+          <h3>IA e produto</h3>
+          <p>Elaboração de prompts, definição de funcionalidades, validação de interfaces e fluxos</p>
+        </div>
+        <div class="skill">
+          <h3>Hardware</h3>
+          <p>Montagem, diagnóstico e manutenção de computadores; especificação de componentes</p>
+        </div>
+        <div class="skill">
+          <h3>Idiomas</h3>
+          <p>Português nativo · Inglês com leitura avançada, conversação e escrita intermediárias</p>
+        </div>
+        <div class="skill">
+          <h3>Formação</h3>
+          <p>Análise e Desenvolvimento de Sistemas · CEUB · 3º semestre em curso</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" class="contact wrap">
+      <h2>Vamos <em>conversar?</em></h2>
+      <p>Estou procurando um estágio em tecnologia. Se você tem uma vaga, um projeto ou só quer trocar uma ideia, fale comigo.</p>
+      <div class="contact__links">
+        <a class="btn btn--primary" href="mailto:perilodudu@gmail.com">perilodudu@gmail.com</a>
+        <a class="btn btn--ghost" href="assets/Curriculo_Eduardo_Perilo.pdf" download>Baixar currículo</a>
+        <a class="btn btn--ghost" href="https://www.linkedin.com/in/eduardo-perilo/" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a class="btn btn--ghost" href="https://github.com/Eduperilo" target="_blank" rel="noopener">GitHub ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer wrap">
+    <span>© 2026 Eduardo Perilo</span>
+    <span>Brasília, DF</span>
+  </footer>
 </body>
 </html>
